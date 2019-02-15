@@ -22,6 +22,7 @@
     - Error messages / info messages
   - Comment UX
   - Add any JS whatsoever
+  - Make responsive
 - What questions do I have? 
   - Databases????
 
