@@ -21,6 +21,7 @@
     - When navigating
     - Error messages / info messages
   - Comment UX
+  - Add any JS whatsoever
 - What questions do I have? 
   - Databases????
 
